@@ -2,7 +2,7 @@ module github.com/nicokosi/gh-collab-scanner
 
 go 1.26.7
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/cli/go-gh/v2 v2.17.0
